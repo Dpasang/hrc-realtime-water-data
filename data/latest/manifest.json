@@ -1,13 +1,13 @@
 {
-  "started_at": "2026-11-30T01:37:47.492358+08:00",
+  "started_at": "2026-12-01T06:19:31.211201+08:00",
   "timezone": "Asia/Shanghai",
   "source_url": "http://www.hrc.gov.cn/swj/",
   "scheduled_time": "17:00 Asia/Shanghai",
   "trigger": "schedule",
-  "github_run_id": "46290656133",
-  "snapshot_directory": "data/daily/2026-11-30/013747_492358",
+  "github_run_id": "46525896055",
+  "snapshot_directory": "data/daily/2026-12-01/061931_211201",
   "status": "success",
   "rows": 8,
-  "observation_min": "2026-11-29 08:00:00",
-  "observation_max": "2026-11-29 08:00:00"
+  "observation_min": "2026-11-30 08:00:00",
+  "observation_max": "2026-11-30 08:00:00"
 }
