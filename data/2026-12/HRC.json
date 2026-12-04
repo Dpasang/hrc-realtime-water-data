@@ -115,6 +115,64 @@
       "water_level_value": 32.46,
       "flow_value": null,
       "limit_value_number": 32.46
+    },
+    {
+      "station_key": "name:下级湖|微山",
+      "river": "下级湖",
+      "station": "微山",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "32.48",
+      "limit_value_semantics": "positive_value_semantics_unconfirmed",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "missing",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          32.48
+        ],
+        "flow_value": [],
+        "limit_value_number": [
+          32.48
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:下级湖|微山",
+        "river": "下级湖",
+        "station": "微山",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 32.48,
+        "flow_value": null,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "32.48",
+        "limit_value_number": 32.48,
+        "limit_value_semantics": "positive_value_semantics_unconfirmed",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "missing"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 32.48,
+      "flow_value": null,
+      "limit_value_number": 32.48
     }
   ],
   "./data/2026-12/沂河_临沂__ff2c1eee27fc": [
@@ -237,6 +295,66 @@
       "water_level_value": 59.89,
       "flow_value": 3.65,
       "limit_value_number": -4.16
+    },
+    {
+      "station_key": "name:沂河|临沂",
+      "river": "沂河",
+      "station": "临沂",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "-4.01",
+      "limit_value_semantics": "difference_below_threshold",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "valid",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          60.04
+        ],
+        "flow_value": [
+          30.0
+        ],
+        "limit_value_number": [
+          -4.01
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:沂河|临沂",
+        "river": "沂河",
+        "station": "临沂",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 60.04,
+        "flow_value": 30.0,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "-4.01",
+        "limit_value_number": -4.01,
+        "limit_value_semantics": "difference_below_threshold",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "valid"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 60.04,
+      "flow_value": 30.0,
+      "limit_value_number": -4.01
     }
   ],
   "./data/2026-12/洪泽湖_蒋坝__984c336746a5": [
@@ -355,6 +473,64 @@
       "water_level_value": 13.44,
       "flow_value": null,
       "limit_value_number": 13.44
+    },
+    {
+      "station_key": "name:洪泽湖|蒋坝",
+      "river": "洪泽湖",
+      "station": "蒋坝",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "13.33",
+      "limit_value_semantics": "positive_value_semantics_unconfirmed",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "missing",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          13.33
+        ],
+        "flow_value": [],
+        "limit_value_number": [
+          13.33
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:洪泽湖|蒋坝",
+        "river": "洪泽湖",
+        "station": "蒋坝",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 13.33,
+        "flow_value": null,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "13.33",
+        "limit_value_number": 13.33,
+        "limit_value_semantics": "positive_value_semantics_unconfirmed",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "missing"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 13.33,
+      "flow_value": null,
+      "limit_value_number": 13.33
     }
   ],
   "./data/2026-12/淮河_息县__ec93279edc02": [
@@ -477,6 +653,66 @@
       "water_level_value": 37.34,
       "flow_value": 65.4,
       "limit_value_number": -4.16
+    },
+    {
+      "station_key": "name:淮河|息县",
+      "river": "淮河",
+      "station": "息县",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "-4.27",
+      "limit_value_semantics": "difference_below_threshold",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "valid",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          37.23
+        ],
+        "flow_value": [
+          65.2
+        ],
+        "limit_value_number": [
+          -4.27
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:淮河|息县",
+        "river": "淮河",
+        "station": "息县",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 37.23,
+        "flow_value": 65.2,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "-4.27",
+        "limit_value_number": -4.27,
+        "limit_value_semantics": "difference_below_threshold",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "valid"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 37.23,
+      "flow_value": 65.2,
+      "limit_value_number": -4.27
     }
   ],
   "./data/2026-12/淮河_正阳关__8fc698e7d3b0": [
@@ -595,6 +831,64 @@
       "water_level_value": 18.34,
       "flow_value": null,
       "limit_value_number": -5.66
+    },
+    {
+      "station_key": "name:淮河|正阳关",
+      "river": "淮河",
+      "station": "正阳关",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "-5.72",
+      "limit_value_semantics": "difference_below_threshold",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "missing",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          18.28
+        ],
+        "flow_value": [],
+        "limit_value_number": [
+          -5.72
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:淮河|正阳关",
+        "river": "淮河",
+        "station": "正阳关",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 18.28,
+        "flow_value": null,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "-5.72",
+        "limit_value_number": -5.72,
+        "limit_value_semantics": "difference_below_threshold",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "missing"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 18.28,
+      "flow_value": null,
+      "limit_value_number": -5.72
     }
   ],
   "./data/2026-12/淮河_王家坝__68d8fba57901": [
@@ -717,6 +1011,66 @@
       "water_level_value": 21.79,
       "flow_value": 120.0,
       "limit_value_number": -5.71
+    },
+    {
+      "station_key": "name:淮河|王家坝",
+      "river": "淮河",
+      "station": "王家坝",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "-5.63",
+      "limit_value_semantics": "difference_below_threshold",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "valid",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          21.87
+        ],
+        "flow_value": [
+          135.0
+        ],
+        "limit_value_number": [
+          -5.63
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:淮河|王家坝",
+        "river": "淮河",
+        "station": "王家坝",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 21.87,
+        "flow_value": 135.0,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "-5.63",
+        "limit_value_number": -5.63,
+        "limit_value_semantics": "difference_below_threshold",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "valid"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 21.87,
+      "flow_value": 135.0,
+      "limit_value_number": -5.63
     }
   ],
   "./data/2026-12/淮河_蚌埠（吴家渡）__a036438aa27e": [
@@ -839,6 +1193,66 @@
       "water_level_value": 13.52,
       "flow_value": 569.0,
       "limit_value_number": -6.78
+    },
+    {
+      "station_key": "name:淮河|蚌埠（吴家渡）",
+      "river": "淮河",
+      "station": "蚌埠（吴家渡）",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "-6.76",
+      "limit_value_semantics": "difference_below_threshold",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "valid",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          13.54
+        ],
+        "flow_value": [
+          683.0
+        ],
+        "limit_value_number": [
+          -6.76
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:淮河|蚌埠（吴家渡）",
+        "river": "淮河",
+        "station": "蚌埠（吴家渡）",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 13.54,
+        "flow_value": 683.0,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "-6.76",
+        "limit_value_number": -6.76,
+        "limit_value_semantics": "difference_below_threshold",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "valid"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 13.54,
+      "flow_value": 683.0,
+      "limit_value_number": -6.76
     }
   ],
   "./data/2026-12/骆马湖_杨河滩闸__bc5ece1ab06c": [
@@ -957,6 +1371,64 @@
       "water_level_value": 23.12,
       "flow_value": null,
       "limit_value_number": 23.12
+    },
+    {
+      "station_key": "name:骆马湖|杨河滩闸",
+      "river": "骆马湖",
+      "station": "杨河滩闸",
+      "observed_at": "2026-12-04 08:00:00",
+      "units": {
+        "water_level_value": null,
+        "flow_value": null
+      },
+      "unit_status": "not_stated_on_page",
+      "limit_value_raw": "23.09",
+      "limit_value_semantics": "positive_value_semantics_unconfirmed",
+      "quality": {
+        "water_level_value": "valid",
+        "flow_value": "missing",
+        "limit_value_number": "valid"
+      },
+      "raw_variants": {
+        "water_level_value": [
+          23.09
+        ],
+        "flow_value": [],
+        "limit_value_number": [
+          23.09
+        ]
+      },
+      "source_occurrences": 1,
+      "first_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "last_captured_at": "2026-12-05T01:51:27.446406+08:00",
+      "source_manifests": [
+        "data/daily/2026-12-05/015127_446406/manifest.json"
+      ],
+      "original_fields": {
+        "station_key": "name:骆马湖|杨河滩闸",
+        "river": "骆马湖",
+        "station": "杨河滩闸",
+        "observed_at": "2026-12-04 08:00:00",
+        "water_level_value": 23.09,
+        "flow_value": null,
+        "units": {
+          "water_level_value": null,
+          "flow_value": null
+        },
+        "unit_status": "not_stated_on_page",
+        "limit_value_raw": "23.09",
+        "limit_value_number": 23.09,
+        "limit_value_semantics": "positive_value_semantics_unconfirmed",
+        "quality": {
+          "water_level_value": "valid",
+          "flow_value": "missing"
+        },
+        "captured_at": "2026-12-05T01:51:27.446406+08:00",
+        "source_url": "http://www.hrc.gov.cn/swj/"
+      },
+      "water_level_value": 23.09,
+      "flow_value": null,
+      "limit_value_number": 23.09
     }
   ]
 }
