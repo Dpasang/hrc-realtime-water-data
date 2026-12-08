@@ -1,25 +1,25 @@
 ﻿month,station_key,river,station,metric,unit,deduplicated_observations,valid_observations,valid_days,sample_mean,sample_min,sample_max,first_value,last_value,conflicts,missing,note
-2026-12,name:下级湖|微山,下级湖,微山,flow,,6,0,0,,,,,,0,6,sample statistics only; no interpolation
-2026-12,name:下级湖|微山,下级湖,微山,below_threshold_difference,,6,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:下级湖|微山,下级湖,微山,water_level,,6,6,6,32.49333333333333,32.43,32.55,32.43,32.55,0,0,sample statistics only; no interpolation
-2026-12,name:沂河|临沂,沂河,临沂,flow,,6,6,6,37.725,3.65,75.0,20.0,57.7,0,0,sample statistics only; no interpolation
-2026-12,name:沂河|临沂,沂河,临沂,below_threshold_difference,,6,6,6,-4.005,-4.16,-3.87,-4.06,-4.02,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:沂河|临沂,沂河,临沂,water_level,,6,6,6,60.044999999999995,59.89,60.18,59.99,60.03,0,0,sample statistics only; no interpolation
-2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,flow,,6,0,0,,,,,,0,6,sample statistics only; no interpolation
-2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,below_threshold_difference,,6,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,water_level,,6,6,6,13.415,13.27,13.65,13.44,13.65,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|息县,淮河,息县,flow,,6,6,6,59.46666666666667,32.0,65.4,32.0,64.5,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|息县,淮河,息县,below_threshold_difference,,6,6,6,-4.335,-4.61,-4.1,-4.1,-4.61,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:淮河|息县,淮河,息县,water_level,,6,6,6,37.165,36.89,37.4,37.4,36.89,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|正阳关,淮河,正阳关,flow,,6,0,0,,,,,,0,6,sample statistics only; no interpolation
-2026-12,name:淮河|正阳关,淮河,正阳关,below_threshold_difference,,6,6,6,-5.66,-5.75,-5.55,-5.75,-5.55,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:淮河|正阳关,淮河,正阳关,water_level,,6,6,6,18.34,18.25,18.45,18.25,18.45,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|王家坝,淮河,王家坝,flow,,6,6,6,153.83333333333334,120.0,188.0,155.0,188.0,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|王家坝,淮河,王家坝,below_threshold_difference,,6,6,6,-5.648333333333333,-5.75,-5.54,-5.75,-5.54,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:淮河|王家坝,淮河,王家坝,water_level,,6,6,6,21.85166666666667,21.75,21.96,21.75,21.96,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,flow,,6,6,6,741.1666666666666,537.0,1220.0,537.0,1220.0,0,0,sample statistics only; no interpolation
-2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,below_threshold_difference,,6,6,6,-6.66,-6.82,-6.26,-6.76,-6.26,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,water_level,,6,6,6,13.64,13.48,14.04,13.54,14.04,0,0,sample statistics only; no interpolation
-2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,flow,,6,0,0,,,,,,0,6,sample statistics only; no interpolation
-2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,below_threshold_difference,,6,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
-2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,water_level,,6,6,6,23.150000000000002,23.08,23.28,23.13,23.28,0,0,sample statistics only; no interpolation
+2026-12,name:下级湖|微山,下级湖,微山,flow,,7,0,0,,,,,,0,7,sample statistics only; no interpolation
+2026-12,name:下级湖|微山,下级湖,微山,below_threshold_difference,,7,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:下级湖|微山,下级湖,微山,water_level,,7,7,7,32.504285714285714,32.43,32.57,32.43,32.57,0,0,sample statistics only; no interpolation
+2026-12,name:沂河|临沂,沂河,临沂,flow,,7,7,7,40.57857142857143,3.65,75.0,20.0,57.7,0,0,sample statistics only; no interpolation
+2026-12,name:沂河|临沂,沂河,临沂,below_threshold_difference,,7,7,7,-3.9971428571428573,-4.16,-3.87,-4.06,-3.95,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:沂河|临沂,沂河,临沂,water_level,,7,7,7,60.05285714285714,59.89,60.18,59.99,60.1,0,0,sample statistics only; no interpolation
+2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,flow,,7,0,0,,,,,,0,7,sample statistics only; no interpolation
+2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,below_threshold_difference,,7,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:洪泽湖|蒋坝,洪泽湖,蒋坝,water_level,,7,7,7,13.441428571428572,13.27,13.65,13.44,13.6,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|息县,淮河,息县,flow,,7,7,7,60.17142857142858,32.0,65.4,32.0,64.4,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|息县,淮河,息县,below_threshold_difference,,7,7,7,-4.3757142857142854,-4.62,-4.1,-4.1,-4.62,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:淮河|息县,淮河,息县,water_level,,7,7,7,37.12428571428571,36.88,37.4,37.4,36.88,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|正阳关,淮河,正阳关,flow,,7,0,0,,,,,,0,7,sample statistics only; no interpolation
+2026-12,name:淮河|正阳关,淮河,正阳关,below_threshold_difference,,7,7,7,-5.587142857142857,-5.75,-5.15,-5.75,-5.15,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:淮河|正阳关,淮河,正阳关,water_level,,7,7,7,18.412857142857142,18.25,18.85,18.25,18.85,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|王家坝,淮河,王家坝,flow,,7,7,7,167.28571428571428,120.0,248.0,155.0,248.0,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|王家坝,淮河,王家坝,below_threshold_difference,,7,7,7,-5.575714285714286,-5.75,-5.14,-5.75,-5.14,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:淮河|王家坝,淮河,王家坝,water_level,,7,7,7,21.924285714285713,21.75,22.36,21.75,22.36,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,flow,,7,7,7,883.8571428571429,537.0,1740.0,537.0,1740.0,0,0,sample statistics only; no interpolation
+2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,below_threshold_difference,,7,7,7,-6.534285714285715,-6.82,-5.78,-6.76,-5.78,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:淮河|蚌埠（吴家渡）,淮河,蚌埠（吴家渡）,water_level,,7,7,7,13.765714285714285,13.48,14.52,13.54,14.52,0,0,sample statistics only; no interpolation
+2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,flow,,7,0,0,,,,,,0,7,sample statistics only; no interpolation
+2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,below_threshold_difference,,7,0,0,,,,,,0,0,only explicit negative differences; positive mixed-column values excluded
+2026-12,name:骆马湖|杨河滩闸,骆马湖,杨河滩闸,water_level,,7,7,7,23.165714285714284,23.08,23.28,23.13,23.26,0,0,sample statistics only; no interpolation
