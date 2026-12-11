@@ -1,0 +1,58 @@
+[
+  {
+    "river": "淮河",
+    "station": "息县",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 37.55,
+    "flow_value": 69.9
+  },
+  {
+    "river": "淮河",
+    "station": "王家坝",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 22.33,
+    "flow_value": 382.0
+  },
+  {
+    "river": "淮河",
+    "station": "正阳关",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 19.27,
+    "flow_value": null
+  },
+  {
+    "river": "淮河",
+    "station": "蚌埠（吴家渡）",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 16.08,
+    "flow_value": 3200.0
+  },
+  {
+    "river": "洪泽湖",
+    "station": "蒋坝",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 13.71,
+    "flow_value": null
+  },
+  {
+    "river": "沂河",
+    "station": "临沂",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 59.73,
+    "flow_value": 40.0
+  },
+  {
+    "river": "下级湖",
+    "station": "微山",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 32.6,
+    "flow_value": null
+  },
+  {
+    "river": "骆马湖",
+    "station": "杨河滩闸",
+    "observed_at": "2026-12-11 08:00:00",
+    "water_level_value": 23.18,
+    "flow_value": null
+  }
+]
