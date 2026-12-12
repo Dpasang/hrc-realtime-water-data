@@ -1,0 +1,13 @@
+{
+  "started_at": "2026-12-12T10:21:01.882175+08:00",
+  "timezone": "Asia/Shanghai",
+  "source_url": "http://www.hrc.gov.cn/swj/",
+  "scheduled_time": "17:00 Asia/Shanghai",
+  "trigger": "schedule",
+  "github_run_id": "48918609489",
+  "snapshot_directory": "data/daily/2026-12-12/102101_882175",
+  "status": "success",
+  "rows": 8,
+  "observation_min": "2026-12-12 08:00:00",
+  "observation_max": "2026-12-12 08:00:00"
+}
