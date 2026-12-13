@@ -5,7 +5,7 @@
   "source_manifest": "data/daily/2026-12-12/102101_882175/manifest.json",
   "row_count": 8,
   "fresh": true,
-  "freshness_as_of": "2026-12-12T10:21:04.780725+08:00",
+  "freshness_as_of": "2026-12-13T09:03:10.100009+08:00",
   "stale_threshold_hours": 48,
   "stale_station_rows": 0,
   "future_station_rows": 0,
