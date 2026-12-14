@@ -1,11 +1,13 @@
 {
-  "started_at": "2026-12-13T09:03:07.653734+08:00",
+  "started_at": "2026-12-14T08:43:33.874598+08:00",
   "timezone": "Asia/Shanghai",
   "source_url": "http://www.hrc.gov.cn/swj/",
   "scheduled_time": "17:00 Asia/Shanghai",
   "trigger": "schedule",
-  "github_run_id": "49048965460",
-  "snapshot_directory": "data/daily/2026-12-13/090307_653734",
-  "status": "failed",
-  "error": "Required river, station or water level is invalid"
+  "github_run_id": "49186896986",
+  "snapshot_directory": "data/daily/2026-12-14/084333_874598",
+  "status": "success",
+  "rows": 8,
+  "observation_min": "2026-12-14 08:00:00",
+  "observation_max": "2026-12-14 08:00:00"
 }
