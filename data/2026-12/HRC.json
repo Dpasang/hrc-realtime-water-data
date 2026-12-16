@@ -722,11 +722,12 @@
           32.62
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:下级湖|微山",
@@ -747,7 +748,7 @@
           "water_level_value": "valid",
           "flow_value": "missing"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 32.62,
@@ -1504,11 +1505,12 @@
           -4.06
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:沂河|临沂",
@@ -1529,7 +1531,7 @@
           "water_level_value": "valid",
           "flow_value": "valid"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 59.99,
@@ -2260,11 +2262,12 @@
           13.87
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:洪泽湖|蒋坝",
@@ -2285,7 +2288,7 @@
           "water_level_value": "valid",
           "flow_value": "missing"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 13.87,
@@ -3042,11 +3045,12 @@
           -4.0
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:淮河|息县",
@@ -3067,7 +3071,7 @@
           "water_level_value": "valid",
           "flow_value": "valid"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 37.5,
@@ -3798,11 +3802,12 @@
           -4.45
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:淮河|正阳关",
@@ -3823,7 +3828,7 @@
           "water_level_value": "valid",
           "flow_value": "missing"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 19.55,
@@ -4580,11 +4585,12 @@
           -4.43
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:淮河|王家坝",
@@ -4605,7 +4611,7 @@
           "water_level_value": "valid",
           "flow_value": "valid"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 23.07,
@@ -5362,11 +5368,12 @@
           -3.91
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:淮河|蚌埠（吴家渡）",
@@ -5387,7 +5394,7 @@
           "water_level_value": "valid",
           "flow_value": "valid"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 16.39,
@@ -6118,11 +6125,12 @@
           23.19
         ]
       },
-      "source_occurrences": 1,
+      "source_occurrences": 2,
       "first_captured_at": "2026-12-16T12:14:59.996740+08:00",
-      "last_captured_at": "2026-12-16T12:14:59.996740+08:00",
+      "last_captured_at": "2026-12-17T03:23:45.668522+08:00",
       "source_manifests": [
-        "data/daily/2026-12-16/121459_996740/manifest.json"
+        "data/daily/2026-12-16/121459_996740/manifest.json",
+        "data/daily/2026-12-17/032345_668522/manifest.json"
       ],
       "original_fields": {
         "station_key": "name:骆马湖|杨河滩闸",
@@ -6143,7 +6151,7 @@
           "water_level_value": "valid",
           "flow_value": "missing"
         },
-        "captured_at": "2026-12-16T12:14:59.996740+08:00",
+        "captured_at": "2026-12-17T03:23:45.668522+08:00",
         "source_url": "http://www.hrc.gov.cn/swj/"
       },
       "water_level_value": 23.19,
