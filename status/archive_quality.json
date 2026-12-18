@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T23:42:58.850453+08:00",
+  "generated_at": "2026-12-18T23:41:19.342560+08:00",
   "archive_build_success": true,
   "metric_status_counts": {
-    "valid": 2647,
-    "missing": 482
+    "valid": 2667,
+    "missing": 486
   },
-  "source_batches": 92,
-  "station_time_records": 1043,
+  "source_batches": 93,
+  "station_time_records": 1051,
   "mixed_column_policy": "negative values are differences; non-negative semantics remain unconfirmed"
 }
