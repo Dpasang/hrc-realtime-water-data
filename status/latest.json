@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-22T02:48:46.209272+08:00",
+  "generated_at": "2026-12-23T00:36:42.540132+08:00",
   "archive_build_success": true,
   "schedule": "17:00 Asia/Shanghai (09:00 UTC)",
   "month_directories": 34,
   "station_files": 573,
-  "station_time_records": 1075,
+  "station_time_records": 1083,
   "monthly_statistic_rows": 1719,
   "last_collection_attempt": {
-    "started_at": "2026-12-22T02:48:43.580909+08:00",
+    "started_at": "2026-12-23T00:36:39.999728+08:00",
     "timezone": "Asia/Shanghai",
     "source_url": "http://www.hrc.gov.cn/swj/",
     "scheduled_time": "17:00 Asia/Shanghai",
     "trigger": "schedule",
-    "github_run_id": "50873267144",
-    "snapshot_directory": "data/daily/2026-12-22/024843_580909",
+    "github_run_id": "51111594251",
+    "snapshot_directory": "data/daily/2026-12-23/003639_999728",
     "status": "success",
     "rows": 8,
-    "observation_min": "2026-12-21 08:00:00",
-    "observation_max": "2026-12-21 08:00:00"
+    "observation_min": "2026-12-22 08:00:00",
+    "observation_max": "2026-12-22 08:00:00"
   },
   "latest": {
-    "captured_at": "2026-12-22T02:48:43.580909+08:00",
+    "captured_at": "2026-12-23T00:36:39.999728+08:00",
     "timezone": "Asia/Shanghai",
     "source_url": "http://www.hrc.gov.cn/swj/",
-    "source_manifest": "data/daily/2026-12-22/024843_580909/manifest.json",
+    "source_manifest": "data/daily/2026-12-23/003639_999728/manifest.json",
     "row_count": 8,
     "fresh": true,
-    "freshness_as_of": "2026-12-22T02:48:46.209272+08:00",
+    "freshness_as_of": "2026-12-23T00:36:42.540132+08:00",
     "stale_threshold_hours": 48,
     "stale_station_rows": 0,
     "future_station_rows": 0,
     "invalid_time_rows": 0,
-    "observation_min": "2026-12-21T08:00:00+08:00",
-    "observation_max": "2026-12-21T08:00:00+08:00"
+    "observation_min": "2026-12-22T08:00:00+08:00",
+    "observation_max": "2026-12-22T08:00:00+08:00"
   },
   "quality_report": "status/archive_quality.json"
 }
