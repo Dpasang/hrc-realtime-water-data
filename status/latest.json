@@ -1,38 +1,38 @@
 {
-  "generated_at": "2027-01-01T01:04:40.545845+08:00",
+  "generated_at": "2027-01-02T01:15:12.718535+08:00",
   "archive_build_success": true,
   "schedule": "17:00 Asia/Shanghai (09:00 UTC)",
-  "month_directories": 35,
-  "station_files": 581,
-  "station_time_records": 1155,
-  "monthly_statistic_rows": 1743,
+  "month_directories": 36,
+  "station_files": 589,
+  "station_time_records": 1163,
+  "monthly_statistic_rows": 1767,
   "last_collection_attempt": {
-    "started_at": "2027-01-01T01:04:37.707029+08:00",
+    "started_at": "2027-01-02T01:15:10.733954+08:00",
     "timezone": "Asia/Shanghai",
     "source_url": "http://www.hrc.gov.cn/swj/",
     "scheduled_time": "17:00 Asia/Shanghai",
     "trigger": "schedule",
-    "github_run_id": "53004957924",
-    "snapshot_directory": "data/daily/2027-01-01/010437_707029",
+    "github_run_id": "53171634922",
+    "snapshot_directory": "data/daily/2027-01-02/011510_733954",
     "status": "success",
     "rows": 8,
-    "observation_min": "2026-12-31 08:00:00",
-    "observation_max": "2026-12-31 08:00:00"
+    "observation_min": "2027-01-01 08:00:00",
+    "observation_max": "2027-01-01 08:00:00"
   },
   "latest": {
-    "captured_at": "2027-01-01T01:04:37.707029+08:00",
+    "captured_at": "2027-01-02T01:15:10.733954+08:00",
     "timezone": "Asia/Shanghai",
     "source_url": "http://www.hrc.gov.cn/swj/",
-    "source_manifest": "data/daily/2027-01-01/010437_707029/manifest.json",
+    "source_manifest": "data/daily/2027-01-02/011510_733954/manifest.json",
     "row_count": 8,
     "fresh": true,
-    "freshness_as_of": "2027-01-01T01:04:40.545845+08:00",
+    "freshness_as_of": "2027-01-02T01:15:12.718535+08:00",
     "stale_threshold_hours": 48,
     "stale_station_rows": 0,
     "future_station_rows": 0,
     "invalid_time_rows": 0,
-    "observation_min": "2026-12-31T08:00:00+08:00",
-    "observation_max": "2026-12-31T08:00:00+08:00"
+    "observation_min": "2027-01-01T08:00:00+08:00",
+    "observation_max": "2027-01-01T08:00:00+08:00"
   },
   "quality_report": "status/archive_quality.json"
 }
