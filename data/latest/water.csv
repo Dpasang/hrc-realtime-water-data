@@ -1,9 +1,9 @@
 ﻿river,station,observed_at,water_level_value,water_level_unit,flow_value,flow_unit,unit_status,limit_value_raw,limit_value_number,limit_value_semantics,water_level_quality,flow_quality,captured_at,source_url
-淮河,息县,2027-01-01 08:00:00,36.87,,41.4,,not_stated_on_page,-4.63,-4.63,difference_below_threshold,valid,valid,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-淮河,王家坝,2027-01-01 08:00:00,21.94,,195.0,,not_stated_on_page,-5.56,-5.56,difference_below_threshold,valid,valid,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-淮河,正阳关,2027-01-01 08:00:00,18.28,,,,not_stated_on_page,-5.72,-5.72,difference_below_threshold,valid,missing,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-淮河,蚌埠（吴家渡）,2027-01-01 08:00:00,13.91,,1120.0,,not_stated_on_page,-6.39,-6.39,difference_below_threshold,valid,valid,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-洪泽湖,蒋坝,2027-01-01 08:00:00,13.42,,,,not_stated_on_page,13.42,13.42,positive_value_semantics_unconfirmed,valid,missing,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-沂河,临沂,2027-01-01 08:00:00,60.23,,31.8,,not_stated_on_page,-3.82,-3.82,difference_below_threshold,valid,valid,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-下级湖,微山,2027-01-01 08:00:00,32.51,,,,not_stated_on_page,32.51,32.51,positive_value_semantics_unconfirmed,valid,missing,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
-骆马湖,杨河滩闸,2027-01-01 08:00:00,23.31,,,,not_stated_on_page,23.31,23.31,positive_value_semantics_unconfirmed,valid,missing,2027-01-02T01:15:10.733954+08:00,http://www.hrc.gov.cn/swj/
+淮河,息县,2027-01-02 08:00:00,37.03,,41.9,,not_stated_on_page,-4.47,-4.47,difference_below_threshold,valid,valid,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+淮河,王家坝,2027-01-02 08:00:00,21.85,,200.0,,not_stated_on_page,-5.65,-5.65,difference_below_threshold,valid,valid,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+淮河,正阳关,2027-01-02 08:00:00,18.39,,,,not_stated_on_page,-5.61,-5.61,difference_below_threshold,valid,missing,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+淮河,蚌埠（吴家渡）,2027-01-02 08:00:00,13.74,,1050.0,,not_stated_on_page,-6.56,-6.56,difference_below_threshold,valid,valid,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+洪泽湖,蒋坝,2027-01-02 08:00:00,13.37,,,,not_stated_on_page,13.37,13.37,positive_value_semantics_unconfirmed,valid,missing,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+沂河,临沂,2027-01-02 08:00:00,60.26,,27.1,,not_stated_on_page,-3.79,-3.79,difference_below_threshold,valid,valid,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+下级湖,微山,2027-01-02 08:00:00,32.5,,,,not_stated_on_page,32.5,32.5,positive_value_semantics_unconfirmed,valid,missing,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
+骆马湖,杨河滩闸,2027-01-02 08:00:00,23.31,,,,not_stated_on_page,23.31,23.31,positive_value_semantics_unconfirmed,valid,missing,2027-01-03T00:05:50.849952+08:00,http://www.hrc.gov.cn/swj/
